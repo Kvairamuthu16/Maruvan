@@ -1,0 +1,54 @@
+# ── .NET / C# backend ────────────────────────────────────────────────────────
+bin/
+obj/
+*.user
+.vs/
+*.suo
+*.userosscache
+*.sln.docstates
+packages/
+TestResults/
+
+# ── Unity ────────────────────────────────────────────────────────────────────
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Ll]ogs/
+[Mm]emoryCaptures/
+[Uu]ser[Ss]ettings/
+[Bb]uild/
+[Bb]uilds/
+*.pidb
+*.pdb
+*.opendb
+*.VC.db
+sysinfo.txt
+*.booproj
+*.svd
+*.unityproj
+crashlytics-build.properties
+Assets/AssetStoreTools*
+Assets/Plugins/Editor/JetBrains*
+
+# ── OS ───────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# ── IDE ──────────────────────────────────────────────────────────────────────
+.idea/
+*.swp
+*~
+
+# ── Secrets / local config ───────────────────────────────────────────────────
+appsettings.Production.json
+*.pfx
+*.p12
+.env
+.env.local
+
+# ── Docker volumes / terraform state ─────────────────────────────────────────
+*.tfstate
+*.tfstate.backup
+.terraform/

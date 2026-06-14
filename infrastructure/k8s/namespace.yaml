@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: maruvan
+  labels:
+    name: maruvan
+    environment: production
+---
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: maruvan-staging
+  labels:
+    name: maruvan-staging
+    environment: staging

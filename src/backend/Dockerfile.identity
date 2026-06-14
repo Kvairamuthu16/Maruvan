@@ -1,0 +1,14 @@
+FROM mcr.microsoft.com/dotnet/sdk:10.0 AS build
+WORKDIR /build
+
+COPY src/ ./src/
+
+RUN dotnet restore src/Maruvan.Identity/Maruvan.Identity.csproj
+RUN dotnet publish src/Maruvan.Identity/Maruvan.Identity.csproj \
+    -c Release -o /out --no-restore
+
+FROM mcr.microsoft.com/dotnet/aspnet:10.0
+WORKDIR /app
+COPY --from=build /out .
+EXPOSE 8080
+ENTRYPOINT ["dotnet", "Maruvan.Identity.dll"]
